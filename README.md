@@ -1,5 +1,7 @@
 # Subha Mahanti
 
+**[smahanti8.github.io](https://smahanti8.github.io/)** · my website, ALCHEMIST: the story, the engineering, the applications and a creative lab.
+
 **I build the product and engineering organizations that take AI across the trust bar where errors cost bodies, not dashboards — surgical robotics through FDA, enterprise AI at scale, agentic systems shipped in the open.**
 
 One problem at increasing stakes: making powerful systems trustworthy enough to act on the physical world. Real-time distributed systems (MathWorks) — the substrate agent orchestration now runs on. Multi-team embedded engineering on a Class III robotic-surgery platform through design transfer and FDA/CE authorization (Medtronic Hugo™ — IEC 62304, ISO 13485/14971), where I built the SOUP governance function from scratch: automation and intelligence replacing manual vulnerability review of COTS, OTS, and open-source components — and owned it end to end, including weekly sessions with General Counsel on EULA compliance, reselling terms, and IP review. Engineering risk and legal-regulatory risk, held in one seat. Then concept-to-commercialization leadership of new AI/analytics service offerings on an IoT SaaS portfolio (Fortive) — new monetization models built on customer analytics and master data management. Now: a 200+ person global product and engineering org at Schneider Electric.
